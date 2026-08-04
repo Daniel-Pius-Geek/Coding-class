@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#4e5647;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.card{
+    width:400px;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+    position:relative;
+}
+
+/* Top background image */
+.card-top{
+    height:220px;
+    background:url("flower-background.webp") center/cover no-repeat;
+}
+
+/* Profile picture */
+.profile{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:6px solid white;
+    position:absolute;
+    left:50%;
+    top:220px;
+    transform:translate(-50%,-50%);
+    object-fit:cover;
+}
+
+/* Text section */
+.card-content{
+    padding:90px 30px 35px;
+}
+
+.card-content h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.card-content h3{
+    color:#666;
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.description{
+    color:#444;
+    font-size:18px;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+/* Socials */
+.social{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    font-size:18px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+    <div class="card-top"></div>
+
+    <img src="daddy.jpg" class="profile" alt="Paul Pius">
+
+    <div class="card-content">
+
+        <h1>Paul Pius</h1>
+
+        <h3>Design Track</h3>
+
+        <p class="description">
+            I chose the Design Track because I love creating beautiful
+            user-centered interfaces.
+        </p>
+
+        <div class="social">
+            <span>@Paul_Pius</span>
+            <span>@Design_Track</span>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
